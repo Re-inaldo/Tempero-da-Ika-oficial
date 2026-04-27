@@ -1,10 +1,10 @@
 :root {
-    --primary: #2200fffa;
+    --primary: #2200ff;
     --primary-hover: #e0d500;
     --secondary: #FFB01F;
     --bg-color: #fafafa;
     --surface: #FFFFFF;
-    --text-main: #1E1E1E;
+    --text-main: #da7a7a;
     --text-muted: #6B6B6B;
     --radius: 16px;
     --radius-sm: 8px;
